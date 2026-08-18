@@ -4,6 +4,8 @@ The frozen analytical inputs in `data/` and the data-derived outputs in `results
 
 These files are manuscript-specific, further-de-identified derivatives of EnvCoRe-SW v6. When reusing them, cite both this analysis package and the source dataset:
 
+> Liao, Juan. *EnvCoRe-SW Monitoring Comparability Analysis*, version 1.0.0. https://doi.org/10.5281/zenodo.21990938.
+
 > Liao, Juan. *EnvCoRe-SW v6*. Zenodo. Version DOI: https://doi.org/10.5281/zenodo.21732007. Concept DOI: https://doi.org/10.5281/zenodo.21231125.
 
 The repository-level MIT License applies to software in `src/`, `scripts/`, and `tests/`; it does not apply to files covered by this notice.

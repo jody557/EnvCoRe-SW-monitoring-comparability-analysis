@@ -2,13 +2,16 @@ from __future__ import annotations
 
 import hashlib
 from pathlib import Path
+import tomllib
 import zipfile
 
 import pandas as pd
 
 
 ROOT = Path(__file__).resolve().parents[1]
-ARCHIVE = ROOT.parent / f"{ROOT.name}_local-pre-release.zip"
+with (ROOT / "pyproject.toml").open("rb") as stream:
+    VERSION = str(tomllib.load(stream)["project"]["version"])
+ARCHIVE = ROOT.parent / f"{ROOT.name}_v{VERSION}.zip"
 MANIFEST = ROOT / "results" / "release_file_manifest.csv"
 EXCLUDED_PARTS = {".venv", ".git", ".pytest_cache", "__pycache__", "scratch", "tmp"}
 
