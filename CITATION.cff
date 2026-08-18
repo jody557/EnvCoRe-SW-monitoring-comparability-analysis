@@ -1,10 +1,16 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the associated article and the archived software release."
-title: "EnvCoRe-SW monitoring comparability analysis"
+title: "EnvCoRe-SW Monitoring Comparability Analysis"
 type: software
 version: 1.0.0
+
 authors:
   - family-names: Liao
     given-names: Juan
+
+repository-code: "https://github.com/jody557/EnvCoRe-SW-monitoring-comparability-analysis"
+doi: "10.5281/zenodo.21990938"
+
 license: MIT
-abstract: "Manuscript-specific reproducibility code for documentary comparability analyses in water-quality compliance monitoring."
+
+abstract: "Manuscript-specific reproducibility package for documentary structure, cross-context monitoring comparability, monitoring-panel archetypes, and partial identification in water-quality compliance monitoring."
