@@ -86,6 +86,7 @@ Report-internal evaluability is a structural evidence property. It is not an off
 
 ## Related public resources
 
+- This analysis package: [GitHub](https://github.com/jody557/EnvCoRe-SW-monitoring-comparability-analysis); [archived release DOI](https://doi.org/10.5281/zenodo.21990938)
 - EnvCoRe-SW v6: [version DOI](https://doi.org/10.5281/zenodo.21732007); [concept DOI](https://doi.org/10.5281/zenodo.21231125)
 - EnvCoRe-SW public validation code: [GitHub](https://github.com/jody557/EnvCoRe-SW-public-validation-code); [archived v2.0.0 DOI](https://doi.org/10.5281/zenodo.21731218)
 
@@ -93,4 +94,4 @@ Report-internal evaluability is a structural evidence property. It is not an off
 
 The software in `src/`, `scripts/`, and `tests/` is released under the [MIT License](LICENSE). The frozen analytical inputs in `data/` and the data-derived outputs in `results/` are released under the [Creative Commons Attribution 4.0 International License](DATA_LICENSE.md), consistent with the EnvCoRe-SW v6 source-data license. These licenses do not alter the privacy and interpretation boundaries described above.
 
-`CITATION.cff` describes software version 1.0.0. Its release date, public repository URL, article DOI, and archived software DOI are intentionally omitted until those records actually exist; add them immediately before or after the corresponding public release.
+``CITATION.cff` describes software version 1.0.0 and records the public repository, the reserved Zenodo software DOI, and the release date. The associated article DOI will be added when it becomes available.
