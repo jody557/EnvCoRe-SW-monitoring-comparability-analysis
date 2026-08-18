@@ -1,0 +1,6 @@
+file,exists,sha256_matches,rows_match,columns_match
+data/frozen_event_panels.csv.gz,True,True,True,True
+data/frozen_event_parameter_states.csv.gz,True,True,True,True
+data/frozen_candidate_event_states.csv.gz,True,True,True,True
+data/candidate_cores.csv,True,True,True,True
+data/archetype_labels.csv,True,True,True,True

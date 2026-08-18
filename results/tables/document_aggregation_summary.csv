@@ -1,0 +1,11 @@
+layer,metric,numerator,denominator,value
+reported,multi_event_report_n,728.0,728,1.0
+reported,median_delta_max,,728,0.0
+reported,mean_delta_max,,728,0.5288461538461539
+reported,reports_with_panel_inflation_fraction,208.0,728,0.2857142857142857
+reported,reports_with_spurious_pairs_fraction,208.0,728,0.2857142857142857
+evaluable,multi_event_report_n,728.0,728,1.0
+evaluable,median_delta_max,,728,0.0
+evaluable,mean_delta_max,,728,0.4532967032967033
+evaluable,reports_with_panel_inflation_fraction,179.0,728,0.24587912087912087
+evaluable,reports_with_spurious_pairs_fraction,179.0,728,0.24587912087912087

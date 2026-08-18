@@ -1,0 +1,48 @@
+{
+  "cohort": {
+    "event_n": 3869,
+    "report_n": 1402,
+    "facility_n": 1301,
+    "plan_linked_event_n": 1015
+  },
+  "document_aggregation": {
+    "multi_event_report_n": 728,
+    "single_event_report_n": 674,
+    "reported_inflated_report_n": 208,
+    "evaluable_inflated_report_n": 179,
+    "reported_pseudo_n": 363,
+    "reported_pseudo_denominator": 5479,
+    "evaluable_pseudo_n": 326,
+    "evaluable_pseudo_denominator": 5178
+  },
+  "monitoring_to_evidence": {
+    "required_opportunity_n": 12378,
+    "reported_given_required_n": 8225,
+    "evaluable_given_required_n": 5222,
+    "evaluable_given_required_fraction": 0.4218775246404912
+  },
+  "archetypes": {
+    "planned": {"selected_k": 4, "bootstrap_ari": 0.7286213213259944, "heldout_ari": 0.7646869551985518},
+    "reported": {"selected_k": 8, "bootstrap_ari": 0.6018106203524464, "heldout_ari": 0.591340084482358},
+    "evaluable": {"selected_k": 9, "bootstrap_ari": 0.7644749653884505, "heldout_ari": 0.787185407082846}
+  },
+  "candidate_coverage": {
+    "candidate_n": 15,
+    "overall_E_min": 0.2597570431636081,
+    "overall_E_max": 0.6063582321013181,
+    "zero_min_candidate_n": 14,
+    "ph_worst_context_min_E": 0.1428571428571428,
+    "spearman_rho": [0.9510105869465038, 0.4225771273642583, 0.2973093626895344, 0.4330127018922192]
+  },
+  "partial_identification": {
+    "width_min": 0.3972602739726027,
+    "width_max": 0.7273197208581028,
+    "width_median": 0.6619281468079607,
+    "all_pair_n": 1185,
+    "estimable_nontie_pair_n": 862,
+    "ordering_unidentified_n": 861,
+    "major_n20_nontie_pair_n": 744,
+    "major_n20_unidentified_n": 743,
+    "opposite_direction_n": 0
+  }
+}

@@ -1,0 +1,16 @@
+candidate_id,panel_size,parameters,parameter_count,interpretive_role,overall_decision,freeze_status,screening_outcome_used_for_selection
+CORE_1_00001,1,ph,1,Sensitivity 1,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_1_00002,1,fecal_coliform,1,Subgroup only,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_1_00003,1,bod5,1,Alternative only,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_2_00016,2,fecal_coliform|ph,2,Subgroup only,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_2_00017,2,bod5|ph,2,Sensitivity 2,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_2_00019,2,cod|ph,2,Not selected,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_3_00121,3,bod5|fecal_coliform|ph,3,Alternative only,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_3_00134,3,anionic_surfactants|bod5|ph,3,Subgroup only,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_3_00212,3,anionic_surfactants|bod5|fecal_coliform,3,Subgroup only,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_4_00576,4,anionic_surfactants|bod5|fecal_coliform|ph,4,Not selected,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_4_01745,4,cadmium|hexavalent_chromium|lead|mercury,4,Subgroup only,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_4_01781,4,arsenic|cadmium|lead|mercury,4,Not selected,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_5_02741,5,arsenic|cadmium|hexavalent_chromium|mercury|ph,5,Not selected,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_5_02782,5,arsenic|cadmium|lead|mercury|ph,5,Not selected,NO_COMMON_CORE_SUPPORTED,FROZEN,False
+CORE_5_04714,5,arsenic|cadmium|hexavalent_chromium|lead|mercury,5,Subgroup only,NO_COMMON_CORE_SUPPORTED,FROZEN,False

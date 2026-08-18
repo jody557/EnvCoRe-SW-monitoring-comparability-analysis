@@ -1,0 +1,5 @@
+stage,opportunity_n,conditional_fraction
+required,12378,1.0
+reported_given_required,8225,0.664485377282275
+evaluable_given_required,5222,0.4218775246404912
+evaluable_given_reported_and_required,5222,0.6348936170212766

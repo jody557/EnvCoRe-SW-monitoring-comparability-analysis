@@ -1,0 +1,10 @@
+check,result,detail
+candidate_event_partition,PASS,"58,035 rows; exactly one state per candidate-event pair"
+archetype_model_selection,PASS,"k=4 planned, k=8 reported, k=9 evaluable"
+planned_archetype_assignment,PASS,"1,015/1,015 eligible events assigned once"
+reported_archetype_assignment,PASS,"3,869/3,869 events assigned once"
+evaluable_archetype_assignment,PASS,"3,869/3,869 events assigned once; 537 all-zero events retained"
+assumption_index_endpoints,PASS,p_tilde(0)=L_C and p_tilde(1)=U_C for all 15 candidates
+pairwise_opposite_direction,PASS,0 identified opposite-direction comparisons
+outcome_independence,PASS,screening outcomes were not used for clustering or candidate selection
+archetype_bootstrap_resample_retention,PASS,660/660 requested facility-bootstrap resamples retained across 33 layer-k solutions; 0 skipped

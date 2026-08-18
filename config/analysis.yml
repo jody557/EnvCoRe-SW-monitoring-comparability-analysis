@@ -1,0 +1,31 @@
+{
+  "analysis_version": "manuscript-reproducibility-v1",
+  "random_seed": 20260808,
+  "validation_fraction": 0.30,
+  "inputs": {
+    "event_panels": "data/frozen_event_panels.csv.gz",
+    "event_parameter_states": "data/frozen_event_parameter_states.csv.gz",
+    "candidate_event_states": "data/frozen_candidate_event_states.csv.gz",
+    "candidate_cores": "data/candidate_cores.csv",
+    "archetype_labels": "data/archetype_labels.csv"
+  },
+  "archetypes": {
+    "k_min": 2,
+    "k_max": 12,
+    "bootstrap_replicates": 20,
+    "silhouette_sample_size": 1500,
+    "minimum_cluster_n": 30,
+    "minimum_cluster_fraction": 0.03,
+    "layer_seed_offsets": {"planned": 10, "reported": 20, "evaluable": 30}
+  },
+  "document_aggregation": {"bootstrap_replicates": 2000, "bootstrap_seed": 20260810},
+  "candidate_analysis": {
+    "context_families": ["year", "facility_type", "monitoring_type"],
+    "major_stratum_min_n": 20
+  },
+  "partial_identification": {
+    "tolerance": 1.0e-12,
+    "pi_grid": [0.0, 0.05, 0.10, 0.20, 0.30, 0.50, 1.0]
+  },
+  "outputs": {"tables": "results/tables", "figures": "results/figures"}
+}

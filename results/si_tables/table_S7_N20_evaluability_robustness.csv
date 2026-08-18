@@ -1,0 +1,5 @@
+metric,primary_rule,N_ge_20_robustness
+candidates_evaluated,15.0,15.0
+candidates_with_exact_zero_worst_context_minimum,14.0,14.0
+ph_worst_context_minimum,0.1428571428571428,0.1428571428571428
+maximum_improvement_in_worst_context_minimum,,0.0

@@ -1,0 +1,22 @@
+layer,archetype_id,event_n,median_panel_size,descriptive_name
+planned,PA01,164,22,Broad multi-metal--physicochemical planned pattern
+planned,PA02,405,19,Broad wastewater-quality planned pattern with sanitary indicators
+planned,PA03,224,7,Conventional organic--nutrient wastewater planned pattern
+planned,PA04,222,3,Arsenic--cadmium--pH-dominant planned pattern
+reported,RA01,354,1,pH-dominant single-parameter reported pattern
+reported,RA02,868,10,Broad organic--microbial wastewater reported pattern
+reported,RA03,258,3,COD--ammonia-dominant reported pattern
+reported,RA04,312,1,Fecal-coliform-only reported pattern
+reported,RA05,1355,12,Broad multi-metal--mixed-water reported pattern
+reported,RA06,215,2,BOD5-dominant reported pattern
+reported,RA07,374,7,Conventional organic--nutrient multiparameter reported pattern
+reported,RA08,133,7,RA08 (numeric identifier retained; no defensible substantive label)
+evaluable,EA01,321,4,Nutrient--organic evaluable parameter pattern
+evaluable,EA02,308,1,Fecal-coliform-dominant evaluable pattern
+evaluable,EA03,616,8,Broad organic--microbial evaluable pattern
+evaluable,EA04,504,6,Multi-metal--pH evaluable pattern
+evaluable,EA05,114,1,BOD5-dominant low-dimensional evaluable pattern
+evaluable,EA06,274,1,pH-only evaluable pattern
+evaluable,EA07,537,0,Zero-evaluable-information state
+evaluable,EA08,243,5,COD--solids--organic evaluable pattern
+evaluable,EA09,952,13,Broad multi-metal--mixed-water evaluable pattern

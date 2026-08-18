@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "event_rows": 3869,
+  "unique_events": 3869,
+  "unique_reports": 1402,
+  "unique_facilities": 1301,
+  "plan_linked_events": 1015,
+  "parameter_state_rows": 33149,
+  "candidate_event_rows": 58035,
+  "candidate_count": 15,
+  "archetype_label_count": 21,
+  "duplicate_candidate_events": 0
+}
