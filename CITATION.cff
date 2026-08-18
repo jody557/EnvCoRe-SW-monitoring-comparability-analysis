@@ -3,6 +3,7 @@ message: "If you use this software, please cite the associated article and the a
 title: "EnvCoRe-SW Monitoring Comparability Analysis"
 type: software
 version: 1.0.0
+date-released: 2026-08-18
 
 authors:
   - family-names: Liao
@@ -14,3 +15,4 @@ doi: "10.5281/zenodo.21990938"
 license: MIT
 
 abstract: "Manuscript-specific reproducibility package for documentary structure, cross-context monitoring comparability, monitoring-panel archetypes, and partial identification in water-quality compliance monitoring."
+
